@@ -1,0 +1,46 @@
+import React, { useEffect } from 'react';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { ErrorBoundary } from './shared/components/ErrorBoundary/ErrorBoundary';
+// import { ToastProvider } from '@/shared/components/common/ToastMessage/ToastProvider';
+import { detectAndApplyTheme } from '@/shared/theme/detector';
+import '@/shared/styles/colors.css';
+import { HomePage } from './pages/HomePage';
+import { TypoPage } from './pages/TypoPage';
+import { ColorsPage } from './pages/ColorsPage';
+import { ShadowPage } from './pages/ShadowPage';
+import { SpacePage } from './pages/SpacePage';
+import { BackgroundPage } from './pages/BackgroundPage';
+import { ButtonPage } from './pages/ButtonPage';
+
+const App = () => {
+  useEffect(() => {
+    // 개발환경에서 테마 적용
+    detectAndApplyTheme();
+
+    // URL 파라미터에서 테마 읽기
+    const urlParams = new URLSearchParams(window.location.search);
+    const themeParam = urlParams.get('theme');
+
+    if (themeParam) {
+      document.documentElement.setAttribute('data-theme', themeParam);
+    }
+  }, []);
+
+  return (
+    <ErrorBoundary>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/typo" element={<TypoPage />} />
+          <Route path="/colors" element={<ColorsPage />} />
+          <Route path="/shadows" element={<ShadowPage />} />
+          <Route path="/spaces" element={<SpacePage />} />
+          <Route path="/backgrounds" element={<BackgroundPage />} />
+          <Route path="/buttons" element={<ButtonPage />} />
+        </Routes>
+      </BrowserRouter>
+    </ErrorBoundary>
+  );
+};
+
+export default App;
