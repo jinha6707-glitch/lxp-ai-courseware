@@ -38,6 +38,9 @@ export function HomePage() {
           <Link to="/textarea" className={homeStyles.link}>
             Textarea Component
           </Link>
+          <Link to="/accordion" className={homeStyles.link}>
+            Accordion Component
+          </Link>
         </nav>
       </div>
     </main>
