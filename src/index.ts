@@ -1,5 +1,5 @@
 import './i18n';
-import './globals.css.ts';
+import './globals.css';
 import { createWebComponent } from './shared/web-components/create-web-component';
 import App from './App';
 

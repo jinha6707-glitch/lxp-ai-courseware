@@ -41,18 +41,15 @@ export function ShadowPage() {
 
         {/* Shadow Grid */}
         <div className={shadowStyles.shadowGrid}>
-          {orderedShadows.map(([key]) => (
+          {orderedShadows.map(([key, shadowValue]) => (
             <div key={key} className={shadowStyles.shadowItem}>
               <div className={shadowStyles.shadowLabel}>{key}</div>
-              <div className={`${shadowStyles.shadowBox} ${shadows[key]}`} />
+              <div
+                className={shadowStyles.shadowBox}
+                style={{ boxShadow: shadowValue }}
+              />
             </div>
           ))}
-        </div>
-        <div className={shadowStyles.shadowItem}>
-          <div className={shadowStyles.shadowLabel}>shadow-3xl</div>
-          <div
-            className={`${shadowStyles.shadowBox} ${shadows['shadow-3xl']}`}
-          />
         </div>
       </div>
     </main>

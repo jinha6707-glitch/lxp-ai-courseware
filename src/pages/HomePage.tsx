@@ -29,6 +29,9 @@ export function HomePage() {
           <Link to="/text-input" className={homeStyles.link}>
             TextInput Component
           </Link>
+          <Link to="/confirm-dialog" className={homeStyles.link}>
+            ConfirmDialog Component
+          </Link>
         </nav>
       </div>
     </main>

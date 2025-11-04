@@ -188,7 +188,7 @@ export const buttonSizes = styleVariants({
     typo['label-xsm-500'],
     {
       padding: '4px 6px',
-      minHeight: '24px',
+      height: '24px',
       borderRadius: radiusValues['radi2Xsm-6'],
     },
   ],
@@ -196,7 +196,7 @@ export const buttonSizes = styleVariants({
     typo['label-xsm-500'],
     {
       padding: '8px 16px',
-      minHeight: '36px',
+      height: '36px',
       borderRadius: radiusValues['radiXsm-8'],
     },
   ],
@@ -204,7 +204,7 @@ export const buttonSizes = styleVariants({
     typo['label-md-500'],
     {
       padding: '10px 18px',
-      minHeight: '44px',
+      height: '44px',
       borderRadius: radiusValues['radiXsm-8'],
     },
   ],
@@ -212,7 +212,7 @@ export const buttonSizes = styleVariants({
     typo['label-lg-700'],
     {
       padding: '14px 24px',
-      minHeight: '52px',
+      height: '52px',
       borderRadius: radiusValues['radiMd-12'],
     },
   ],

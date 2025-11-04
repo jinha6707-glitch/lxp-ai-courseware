@@ -1,0 +1,15 @@
+/* 전역 폰트 설정 */
+* {
+  font-family: 'Pretendard', sans-serif;
+}
+
+/* 헤딩과 문단 요소의 기본 마진/패딩 제거 */
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+}

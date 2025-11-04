@@ -12,6 +12,7 @@ import { SpacePage } from './pages/SpacePage';
 import { BackgroundPage } from './pages/BackgroundPage';
 import { ButtonPage } from './pages/ButtonPage';
 import { TextInputPage } from './pages/TextInputPage';
+import { ConfirmDialogPage } from './pages/ConfirmDialogPage';
 
 const App = () => {
   useEffect(() => {
@@ -39,6 +40,7 @@ const App = () => {
           <Route path="/backgrounds" element={<BackgroundPage />} />
           <Route path="/buttons" element={<ButtonPage />} />
           <Route path="/text-input" element={<TextInputPage />} />
+          <Route path="/confirm-dialog" element={<ConfirmDialogPage />} />
         </Routes>
       </BrowserRouter>
     </ErrorBoundary>
