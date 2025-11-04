@@ -25,6 +25,7 @@ export const title = style({
 
 export const nav = style({
   display: 'flex',
+  flexWrap: 'wrap',
   gap: '16px',
 });
 

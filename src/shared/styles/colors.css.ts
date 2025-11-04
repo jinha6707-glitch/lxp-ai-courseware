@@ -303,6 +303,7 @@ globalStyle(':root:not([data-color-mode="dark"])', {
 
     // Background Colors (Light Mode)
     '--background-hierarchy-primary': colors['cool-gray-99'],
+    '--background-hierarchy-primary-subtle': colors['cool-gray-96'],
     '--background-hierarchy-secondary': colors['cool-gray-95'],
     '--background-hierarchy-tertiary': colors['cool-gray-90'],
     '--background-hierarchy-quaternary': colors['cool-gray-85'],
@@ -447,6 +448,7 @@ globalStyle(':root[data-color-mode="dark"]', {
 
     // Background Colors (Dark Mode)
     '--background-hierarchy-primary': colors['cool-gray-5'],
+    '--background-hierarchy-primary-subtle': colors['cool-gray-14'],
     '--background-hierarchy-secondary': colors['cool-gray-10'],
     '--background-hierarchy-tertiary': colors['cool-gray-15'],
     '--background-hierarchy-quaternary': colors['cool-gray-20'],

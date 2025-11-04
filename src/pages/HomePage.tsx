@@ -32,6 +32,9 @@ export function HomePage() {
           <Link to="/confirm-dialog" className={homeStyles.link}>
             ConfirmDialog Component
           </Link>
+          <Link to="/selectbox" className={homeStyles.link}>
+            Selectbox Component
+          </Link>
         </nav>
       </div>
     </main>
