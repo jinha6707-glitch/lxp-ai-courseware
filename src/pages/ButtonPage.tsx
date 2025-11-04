@@ -562,6 +562,416 @@ export function ButtonPage() {
             </div>
           </div>
         </section>
+
+        {/* Figma Design Variations Section */}
+        <section className={buttonPageStyles.section}>
+          <h2 className={buttonPageStyles.subtitle}>
+            Figma Design Variations (더보기 버튼)
+          </h2>
+          <p className={buttonPageStyles.descriptionText}>
+            모든 Figma 디자인 스타일을 Button 컴포넌트로 구현한 예제들입니다.
+          </p>
+
+          {/* Row 1 */}
+          <div className={buttonPageStyles.buttonGroup}>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Text-only (Blue)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-coursmos-primary"
+                backgroundColor="transparent"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Light-filled (Gray)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-hierarchy-primary"
+                backgroundColor="background-hierarchy-secondary"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Outlined (Blue)
+              </div>
+              <Button
+                variant="neutralWhite"
+                textColor="text-coursmos-primary"
+                borderColor="border-coursmos-primary"
+                backgroundColor="background-neutral-white"
+                showBorder={true}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Light-filled (Gray)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-hierarchy-primary"
+                backgroundColor="background-hierarchy-secondary"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Text-only (Blue)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-coursmos-primary"
+                backgroundColor="transparent"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+          </div>
+
+          {/* Row 2 */}
+          <div className={buttonPageStyles.buttonGroup}>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Text-only (Gray)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-hierarchy-primary"
+                backgroundColor="transparent"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Light-filled (Gray)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-hierarchy-primary"
+                backgroundColor="background-hierarchy-secondary"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Outlined (Light Blue)
+              </div>
+              <Button
+                variant="neutralWhite"
+                textColor="text-hierarchy-primary"
+                borderColor="border-hierarchy-tertiary"
+                backgroundColor="background-neutral-white"
+                showBorder={true}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Light-filled (Gray)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-hierarchy-primary"
+                backgroundColor="background-hierarchy-secondary"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Text-only (Gray)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-hierarchy-primary"
+                backgroundColor="transparent"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+          </div>
+
+          {/* Row 3 */}
+          <div className={buttonPageStyles.buttonGroup}>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Text-only (Blue)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-coursmos-primary"
+                backgroundColor="transparent"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Light-filled (Light Blue)
+              </div>
+              <Button
+                variant="coursemosQuinarySubtle"
+                textColor="text-coursmos-primary"
+                backgroundColor="background-coursemos-quinary-subtle"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Outlined (Blue)
+              </div>
+              <Button
+                variant="neutralWhite"
+                textColor="text-coursmos-primary"
+                borderColor="border-coursmos-primary"
+                backgroundColor="background-neutral-white"
+                showBorder={true}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Light-filled (Light Blue)
+              </div>
+              <Button
+                variant="coursemosQuinarySubtle"
+                textColor="text-coursmos-primary"
+                backgroundColor="background-coursemos-quinary-subtle"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Text-only (Blue)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-coursmos-primary"
+                backgroundColor="transparent"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+          </div>
+
+          {/* Row 4 */}
+          <div className={buttonPageStyles.buttonGroup}>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Text-only (Gray)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-hierarchy-primary"
+                backgroundColor="transparent"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Light-filled (Gray + Light Blue)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-hierarchy-primary"
+                backgroundColor="background-coursemos-quinary-subtle"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Outlined (Light Blue)
+              </div>
+              <Button
+                variant="neutralWhite"
+                textColor="text-hierarchy-primary"
+                borderColor="border-hierarchy-tertiary"
+                backgroundColor="background-neutral-white"
+                showBorder={true}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Light-filled (Gray + Light Blue)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-hierarchy-primary"
+                backgroundColor="background-coursemos-quinary-subtle"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Text-only (Gray)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-hierarchy-primary"
+                backgroundColor="transparent"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+          </div>
+
+          {/* Row 5 */}
+          <div className={buttonPageStyles.buttonGroup}>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Text-only (Gray)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-hierarchy-primary"
+                backgroundColor="transparent"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Light-filled (Gray + Light Blue)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-hierarchy-primary"
+                backgroundColor="background-coursemos-quinary-subtle"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Outlined (Light Blue)
+              </div>
+              <Button
+                variant="neutralWhite"
+                textColor="text-hierarchy-primary"
+                borderColor="border-hierarchy-tertiary"
+                backgroundColor="background-neutral-white"
+                showBorder={true}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Light-filled (Gray + Light Blue)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-hierarchy-primary"
+                backgroundColor="background-coursemos-quinary-subtle"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+            <div className={buttonPageStyles.buttonItem}>
+              <div className={buttonPageStyles.buttonLabel}>
+                Text-only (Gray)
+              </div>
+              <Button
+                variant="hierarchySecondary"
+                textColor="text-hierarchy-primary"
+                backgroundColor="transparent"
+                showBorder={false}
+                size="xSmall"
+                rightIcon={<WrapperIcon />}
+              >
+                더보기
+              </Button>
+            </div>
+          </div>
+        </section>
       </div>
     </main>
   );

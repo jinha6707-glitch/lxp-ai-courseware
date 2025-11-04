@@ -8,6 +8,7 @@ const baseButton = style({
   alignItems: 'center',
   justifyContent: 'center',
   border: 'none',
+  borderStyle: 'none',
   cursor: 'pointer',
 
   fontFamily: "'Pretendard', sans-serif",
@@ -183,6 +184,14 @@ export const buttonVariants = styleVariants({
 
 // Button Sizes
 export const buttonSizes = styleVariants({
+  xSmall: [
+    typo['label-xsm-500'],
+    {
+      padding: '4px 6px',
+      minHeight: '24px',
+      borderRadius: radiusValues['radi2Xsm-6'],
+    },
+  ],
   small: [
     typo['label-xsm-500'],
     {
@@ -251,4 +260,93 @@ export const iconRight = style({
   justifyContent: 'center',
   flexShrink: 0,
   marginRight: '-2px',
+});
+
+// Custom styled button (for custom backgroundColor, showBorder props)
+export const customStyled = style({
+  transition: 'background-color 0.2s ease, border-color 0.2s ease',
+});
+
+// Transparent background with hover
+export const transparentBg = style({
+  backgroundColor: 'transparent',
+  selectors: {
+    '&[data-bg="transparent"]:hover:not(:disabled)': {
+      backgroundColor: 'var(--background-hierarchy-secondary)',
+    },
+    '&[data-bg="transparent"]:active:not(:disabled)': {
+      backgroundColor: 'var(--background-hierarchy-tertiary)',
+    },
+    '&[data-bg="transparent"]:focus:not(:disabled)': {
+      outline: '2px solid var(--border-coursmos-quaternary)',
+    },
+    '&[data-bg="transparent"]:disabled': {
+      opacity: 0.4,
+      cursor: 'not-allowed',
+    },
+  },
+});
+
+// Light filled background with hover
+export const lightFilledBg = style({
+  backgroundColor: 'var(--background-hierarchy-secondary)',
+  selectors: {
+    '&[data-bg="background-hierarchy-secondary"]:hover:not(:disabled)': {
+      backgroundColor: 'var(--background-hierarchy-tertiary)',
+    },
+    '&[data-bg="background-hierarchy-secondary"]:active:not(:disabled)': {
+      backgroundColor: 'var(--background-hierarchy-quaternary)',
+    },
+    '&[data-bg="background-hierarchy-secondary"]:focus:not(:disabled)': {
+      outline: '2px solid var(--border-coursmos-quaternary)',
+    },
+    '&[data-bg="background-hierarchy-secondary"]:disabled': {
+      opacity: 0.4,
+      cursor: 'not-allowed',
+    },
+  },
+});
+
+// Light blue filled background with hover
+export const lightBlueFilledBg = style({
+  backgroundColor: 'var(--background-coursemos-quinary-subtle)',
+  selectors: {
+    '&[data-bg="background-coursemos-quinary-subtle"]:hover:not(:disabled)': {
+      backgroundColor: 'var(--background-coursemos-quinary)',
+    },
+    '&[data-bg="background-coursemos-quinary-subtle"]:active:not(:disabled)': {
+      backgroundColor: 'var(--background-coursemos-senary)',
+    },
+    '&[data-bg="background-coursemos-quinary-subtle"]:focus:not(:disabled)': {
+      outline: '2px solid var(--border-coursmos-quaternary)',
+    },
+    '&[data-bg="background-coursemos-quinary-subtle"]:disabled': {
+      opacity: 0.4,
+      cursor: 'not-allowed',
+    },
+  },
+});
+
+// Outlined button with hover
+export const outlinedButton = style({
+  backgroundColor: 'var(--background-neutral-white)',
+  selectors: {
+    '&[data-bg="background-neutral-white"][data-border="true"]:hover:not(:disabled)':
+      {
+        backgroundColor: 'var(--background-coursemos-senary)',
+      },
+    '&[data-bg="background-neutral-white"][data-border="true"]:active:not(:disabled)':
+      {
+        backgroundColor: 'var(--background-coursemos-quinary)',
+      },
+    '&[data-bg="background-neutral-white"][data-border="true"]:focus:not(:disabled)':
+      {
+        borderWidth: '2px',
+        outline: 'none',
+      },
+    '&[data-bg="background-neutral-white"][data-border="true"]:disabled': {
+      opacity: 0.4,
+      cursor: 'not-allowed',
+    },
+  },
 });
