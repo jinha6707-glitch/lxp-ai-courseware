@@ -41,6 +41,9 @@ export function HomePage() {
           <Link to="/accordion" className={homeStyles.link}>
             Accordion Component
           </Link>
+          <Link to="/filebox" className={homeStyles.link}>
+            Filebox Component
+          </Link>
         </nav>
       </div>
     </main>

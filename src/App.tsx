@@ -16,6 +16,7 @@ import { ConfirmDialogPage } from './pages/ConfirmDialogPage';
 import { SelectboxPage } from './pages/SelectboxPage';
 import { TextareaPage } from './pages/TextareaPage';
 import { AccordionPage } from './pages/AccordionPage';
+import { FileboxPage } from './pages/FileboxPage';
 
 const App = () => {
   useEffect(() => {
@@ -47,6 +48,7 @@ const App = () => {
           <Route path="/selectbox" element={<SelectboxPage />} />
           <Route path="/textarea" element={<TextareaPage />} />
           <Route path="/accordion" element={<AccordionPage />} />
+          <Route path="/filebox" element={<FileboxPage />} />
         </Routes>
       </BrowserRouter>
     </ErrorBoundary>
