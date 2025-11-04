@@ -35,6 +35,9 @@ export function HomePage() {
           <Link to="/selectbox" className={homeStyles.link}>
             Selectbox Component
           </Link>
+          <Link to="/textarea" className={homeStyles.link}>
+            Textarea Component
+          </Link>
         </nav>
       </div>
     </main>
