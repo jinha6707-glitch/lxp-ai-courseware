@@ -11,6 +11,7 @@ import { ShadowPage } from './pages/ShadowPage';
 import { SpacePage } from './pages/SpacePage';
 import { BackgroundPage } from './pages/BackgroundPage';
 import { ButtonPage } from './pages/ButtonPage';
+import { TextInputPage } from './pages/TextInputPage';
 
 const App = () => {
   useEffect(() => {
@@ -37,6 +38,7 @@ const App = () => {
           <Route path="/spaces" element={<SpacePage />} />
           <Route path="/backgrounds" element={<BackgroundPage />} />
           <Route path="/buttons" element={<ButtonPage />} />
+          <Route path="/text-input" element={<TextInputPage />} />
         </Routes>
       </BrowserRouter>
     </ErrorBoundary>

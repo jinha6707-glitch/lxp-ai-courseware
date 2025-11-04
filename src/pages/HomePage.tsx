@@ -26,6 +26,9 @@ export function HomePage() {
           <Link to="/buttons" className={homeStyles.link}>
             Button Component
           </Link>
+          <Link to="/text-input" className={homeStyles.link}>
+            TextInput Component
+          </Link>
         </nav>
       </div>
     </main>
