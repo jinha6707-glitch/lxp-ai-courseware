@@ -321,6 +321,7 @@ globalStyle(':root:not([data-color-mode="dark"])', {
 
     '--background-neutral-white': colors['white'],
     '--background-neutral-black': colors['black'],
+    '--background-neutral-black-80%': 'rgba(0, 0, 0, 0.8)',
 
     '--background-coursemos-primary': colors['cos-50'],
     '--background-coursemos-secondary': colors['cos-45'],
@@ -473,6 +474,7 @@ globalStyle(':root[data-color-mode="dark"]', {
     '--background-neutral-white': colors['black'],
     '--background-neutral-black': colors['white'],
     '--background-neutral-gray': colors['cool-gray-15'],
+    '--background-neutral-black-80%': 'rgba(0, 0, 0, 0.8)',
 
     '--background-coursemos-primary': colors['cos-50'],
     '--background-coursemos-secondary': colors['cos-55'],

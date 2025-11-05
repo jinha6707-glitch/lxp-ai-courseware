@@ -47,6 +47,9 @@ export function HomePage() {
           <Link to="/tag-button" className={homeStyles.link}>
             TagButton Component
           </Link>
+          <Link to="/tooltip" className={homeStyles.link}>
+            Tooltip Component
+          </Link>
         </nav>
       </div>
     </main>
