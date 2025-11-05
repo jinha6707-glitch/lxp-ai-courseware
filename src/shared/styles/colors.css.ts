@@ -205,6 +205,14 @@ export const colors = {
   'etc-85': '#D4C6ED',
   'etc-90': '#E2D9F3',
   'etc-95': '#F1ECF9',
+
+  'tag-01': '#81b0cd',
+  'tag-02': '#e97d88',
+  'tag-03': '#578899',
+  'tag-04': '#f6be3d',
+  'tag-05': '#f68617',
+  'tag-06': '#7298c7',
+  'tag-07': '#a0a124',
 } as const;
 
 // 라이트 모드 색상 (기본)
@@ -349,6 +357,14 @@ globalStyle(':root:not([data-color-mode="dark"])', {
     '--background-noti-primary': colors['noti-95'],
     '--background-prog-primary': colors['prog-95'],
     '--background-etc-primary': colors['etc-95'],
+
+    // Tag Colors
+    '--tag_02': colors['tag-02'],
+    '--tag_03': colors['tag-03'],
+    '--tag_04': colors['tag-04'],
+    '--tag_05': colors['tag-05'],
+    '--tag_06': colors['tag-06'],
+    '--tag_07': colors['tag-07'],
   },
 });
 
@@ -485,6 +501,14 @@ globalStyle(':root[data-color-mode="dark"]', {
     '--background-noti-primary': colors['noti-15'],
     '--background-prog-primary': colors['prog-15'],
     '--background-etc-primary': colors['etc-15'],
+
+    // Tag Colors (Dark Mode)
+    '--tag_02': colors['tag-02'],
+    '--tag_03': colors['tag-03'],
+    '--tag_04': colors['tag-04'],
+    '--tag_05': colors['tag-05'],
+    '--tag_06': colors['tag-06'],
+    '--tag_07': colors['tag-07'],
   },
 });
 

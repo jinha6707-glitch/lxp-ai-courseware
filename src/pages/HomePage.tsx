@@ -44,6 +44,9 @@ export function HomePage() {
           <Link to="/filebox" className={homeStyles.link}>
             Filebox Component
           </Link>
+          <Link to="/tag-button" className={homeStyles.link}>
+            TagButton Component
+          </Link>
         </nav>
       </div>
     </main>
