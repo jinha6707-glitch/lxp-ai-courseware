@@ -246,12 +246,16 @@ export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(
       if (isOverMaxLength && maxLength) {
         return `최대 ${maxLength}자까지 작성이 가능합니다`;
       }
+      if (error && errorMessage) {
+        return errorMessage;
+      }
       if (isEmpty && errorMessage) {
         return errorMessage;
       }
       if (hasValidationError && errorMessage) {
         return errorMessage;
       }
+
       return null;
     };
 
@@ -259,7 +263,14 @@ export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(
     useEffect(() => {
       const errorMsg = getErrorMessage();
       setHasError(!!errorMsg);
-    }, [isOverMaxLength, isEmpty, hasValidationError, errorMessage, maxLength]);
+    }, [
+      isOverMaxLength,
+      isEmpty,
+      hasValidationError,
+      error,
+      errorMessage,
+      maxLength,
+    ]);
 
     return (
       <div className={`${styles.container} ${hasError ? styles.hasError : ''}`}>

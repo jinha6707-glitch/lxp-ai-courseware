@@ -1,5 +1,6 @@
 import { style } from '@vanilla-extract/css';
 import { radiusValues } from '@/shared/styles/radius.css';
+import { typo } from '@/shared/styles/typo.css';
 
 // 컨테이너 (모바일 우선)
 export const container = style({
@@ -8,6 +9,59 @@ export const container = style({
   backgroundColor: 'var(--background-hierarchy-primary)',
   border: '1px solid var(--border-hierarchy-secondary)',
   overflow: 'hidden',
+  marginBottom: '16px',
+
+  '@media': {
+    '(min-width: 768px)': {
+      marginBottom: '24px',
+    },
+  },
+});
+
+export const header = style({
+  display: 'flex',
+  justifyContent: 'center',
+  position: 'relative',
+  gap: '4px',
+  color: 'var(--text-hierarchy-primary)',
+  marginBottom: '24px',
+
+  '@media': {
+    '(min-width: 768px)': {
+      marginBottom: '32px',
+    },
+  },
+});
+
+export const starIcon = style({
+  marginTop: '-32px',
+});
+
+export const lightbulbIcon = style({
+  width: '18px',
+  height: '18px',
+});
+
+export const content = style({
+  display: 'flex',
+  alignItems: 'center',
+  gap: '8px',
+  height: '45px',
+  padding: '12px 24px',
+  borderRadius: radiusValues['radiXsm-8'],
+  backgroundColor: 'var(--background-info-senary-subtle)',
+  marginBottom: '16px',
+
+  '@media': {
+    '(min-width: 768px)': {
+      marginBottom: '24px',
+    },
+  },
+});
+
+export const contentText = style({
+  marginTop: '2px',
+  color: 'var(--text-hierarchy-secondary)',
 });
 
 // 폼 (모바일 우선)
@@ -157,4 +211,25 @@ export const inputWrapper = style({
 export const fileSelectButtonWrapper = style({
   display: 'flex',
   justifyContent: 'flex-start',
+});
+
+export const buttonWrapper = style({
+  display: 'flex',
+  justifyContent: 'center',
+  gap: '4px',
+  padding: '16px',
+
+  '@media': {
+    '(min-width: 768px)': {
+      padding: '24px',
+    },
+  },
+});
+
+export const cancelButton = style({
+  width: '80px',
+});
+
+export const createButton = style({
+  width: '96px',
 });
