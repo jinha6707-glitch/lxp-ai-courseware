@@ -1,7 +1,6 @@
 import React from 'react';
 import * as styles from './ErrorInfobox.css';
-import closeIcon from '@/assets/close.svg';
-import infoIcon from '@/assets/info.svg';
+import closeErrorIcon from '@/assets/close-error.svg';
 
 export interface ErrorInfoboxProps {
   /**
@@ -29,7 +28,6 @@ export function ErrorInfobox({
     <div className={styles.container}>
       <div className={styles.header}>
         <div className={styles.titleWrapper}>
-          <img src={infoIcon} alt="error" className={styles.icon} />
           <span className={styles.title}>{title}</span>
         </div>
         {onClose && (
@@ -39,7 +37,11 @@ export function ErrorInfobox({
             onClick={onClose}
             aria-label="닫기"
           >
-            <img src={closeIcon} alt="close" className={styles.closeIcon} />
+            <img
+              src={closeErrorIcon}
+              alt="close"
+              className={styles.closeIcon}
+            />
           </button>
         )}
       </div>

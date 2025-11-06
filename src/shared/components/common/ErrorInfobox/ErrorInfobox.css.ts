@@ -49,7 +49,7 @@ export const title = style([
 export const closeButton = style({
   position: 'absolute',
   right: '16px',
-  top: '12px',
+  top: '10px',
   background: 'none',
   border: 'none',
   padding: '0',
@@ -57,9 +57,8 @@ export const closeButton = style({
   display: 'flex',
   alignItems: 'center',
   justifyContent: 'center',
-  width: '20px',
-  height: '20px',
-  flexShrink: 0,
+  width: '28px',
+  height: '28px',
 });
 
 export const closeIcon = style({
