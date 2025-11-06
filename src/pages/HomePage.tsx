@@ -3,57 +3,55 @@ import { Link } from 'react-router-dom';
 import * as homeStyles from './HomePage.css';
 
 export function HomePage() {
+  const designSystemLinks = [
+    { path: '/typo', label: 'Typography System' },
+    { path: '/colors', label: 'Color System' },
+    { path: '/shadows', label: 'Shadow System' },
+    { path: '/spaces', label: 'Space System' },
+    { path: '/backgrounds', label: 'Background System' },
+  ];
+
+  const componentLinks = [
+    { path: '/buttons', label: 'Button' },
+    { path: '/text-input', label: 'TextInput' },
+    { path: '/selectbox', label: 'Selectbox' },
+    { path: '/textarea', label: 'Textarea' },
+    { path: '/accordion', label: 'Accordion' },
+    { path: '/filebox', label: 'Filebox' },
+    { path: '/tag-button', label: 'TagButton' },
+    { path: '/tooltip', label: 'Tooltip' },
+    { path: '/popover', label: 'Popover' },
+    { path: '/confirm-dialog', label: 'ConfirmDialog' },
+  ];
+
   return (
     <main className={homeStyles.container}>
       <div className={homeStyles.content}>
         <h1 className={homeStyles.title}>Lxp Ai Courseware</h1>
-        <nav className={homeStyles.nav}>
-          <Link to="/typo" className={homeStyles.link}>
-            Typography System
-          </Link>
-          <Link to="/colors" className={homeStyles.link}>
-            Color System
-          </Link>
-          <Link to="/shadows" className={homeStyles.link}>
-            Shadow System
-          </Link>
-          <Link to="/spaces" className={homeStyles.link}>
-            Space System
-          </Link>
-          <Link to="/backgrounds" className={homeStyles.link}>
-            Background System
-          </Link>
-          <Link to="/buttons" className={homeStyles.link}>
-            Button Component
-          </Link>
-          <Link to="/text-input" className={homeStyles.link}>
-            TextInput Component
-          </Link>
-          <Link to="/confirm-dialog" className={homeStyles.link}>
-            ConfirmDialog Component
-          </Link>
-          <Link to="/selectbox" className={homeStyles.link}>
-            Selectbox Component
-          </Link>
-          <Link to="/textarea" className={homeStyles.link}>
-            Textarea Component
-          </Link>
-          <Link to="/accordion" className={homeStyles.link}>
-            Accordion Component
-          </Link>
-          <Link to="/filebox" className={homeStyles.link}>
-            Filebox Component
-          </Link>
-          <Link to="/tag-button" className={homeStyles.link}>
-            TagButton Component
-          </Link>
-          <Link to="/tooltip" className={homeStyles.link}>
-            Tooltip Component
-          </Link>
-          <Link to="/popover" className={homeStyles.link}>
-            Popover Component
-          </Link>
-        </nav>
+
+        {/* Design System Section */}
+        <section className={homeStyles.section}>
+          <h2 className={homeStyles.sectionTitle}>Design System</h2>
+          <nav className={homeStyles.nav}>
+            {designSystemLinks.map((link) => (
+              <Link key={link.path} to={link.path} className={homeStyles.link}>
+                {link.label}
+              </Link>
+            ))}
+          </nav>
+        </section>
+
+        {/* Components Section */}
+        <section className={homeStyles.section}>
+          <h2 className={homeStyles.sectionTitle}>Components</h2>
+          <nav className={homeStyles.nav}>
+            {componentLinks.map((link) => (
+              <Link key={link.path} to={link.path} className={homeStyles.link}>
+                {link.label}
+              </Link>
+            ))}
+          </nav>
+        </section>
       </div>
     </main>
   );
