@@ -29,6 +29,8 @@ export function HomePage() {
     { path: '/request-section', label: 'RequestSection' },
   ];
 
+  const errorLinks = [{ path: '/error-infobox', label: 'ErrorInfobox' }];
+
   return (
     <main className={homeStyles.container}>
       <div className={homeStyles.content}>
@@ -63,6 +65,18 @@ export function HomePage() {
           <h2 className={homeStyles.sectionTitle}>MockTest</h2>
           <nav className={homeStyles.nav}>
             {mockTestLinks.map((link) => (
+              <Link key={link.path} to={link.path} className={homeStyles.link}>
+                {link.label}
+              </Link>
+            ))}
+          </nav>
+        </section>
+
+        {/* Error Section */}
+        <section className={homeStyles.section}>
+          <h2 className={homeStyles.sectionTitle}>Error</h2>
+          <nav className={homeStyles.nav}>
+            {errorLinks.map((link) => (
               <Link key={link.path} to={link.path} className={homeStyles.link}>
                 {link.label}
               </Link>

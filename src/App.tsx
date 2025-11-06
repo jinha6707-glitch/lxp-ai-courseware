@@ -22,6 +22,7 @@ import { TooltipPage } from './pages/TooltipPage';
 import { PopoverPage } from './pages/PopoverPage';
 import { AdditionalInformationPage } from './pages/AdditionalInformationPage';
 import { RequestSectionPage } from './pages/RequestSectionPage';
+import { ErrorInfoboxPage } from './pages/ErrorInfoboxPage';
 
 const App = () => {
   useEffect(() => {
@@ -62,6 +63,7 @@ const App = () => {
             element={<AdditionalInformationPage />}
           />
           <Route path="/request-section" element={<RequestSectionPage />} />
+          <Route path="/error-infobox" element={<ErrorInfoboxPage />} />
         </Routes>
       </BrowserRouter>
     </ErrorBoundary>
