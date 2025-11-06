@@ -19,6 +19,7 @@ import { AccordionPage } from './pages/AccordionPage';
 import { FileboxPage } from './pages/FileboxPage';
 import { TagButtonPage } from './pages/TagButtonPage';
 import { TooltipPage } from './pages/TooltipPage';
+import { PopoverPage } from './pages/PopoverPage';
 
 const App = () => {
   useEffect(() => {
@@ -53,6 +54,7 @@ const App = () => {
           <Route path="/filebox" element={<FileboxPage />} />
           <Route path="/tag-button" element={<TagButtonPage />} />
           <Route path="/tooltip" element={<TooltipPage />} />
+          <Route path="/popover" element={<PopoverPage />} />
         </Routes>
       </BrowserRouter>
     </ErrorBoundary>

@@ -50,6 +50,9 @@ export function HomePage() {
           <Link to="/tooltip" className={homeStyles.link}>
             Tooltip Component
           </Link>
+          <Link to="/popover" className={homeStyles.link}>
+            Popover Component
+          </Link>
         </nav>
       </div>
     </main>
