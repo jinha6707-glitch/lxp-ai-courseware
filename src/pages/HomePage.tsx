@@ -24,6 +24,10 @@ export function HomePage() {
     { path: '/confirm-dialog', label: 'ConfirmDialog' },
   ];
 
+  const mockTestLinks = [
+    { path: '/additional-information', label: 'AdditionalInformation' },
+  ];
+
   return (
     <main className={homeStyles.container}>
       <div className={homeStyles.content}>
@@ -46,6 +50,18 @@ export function HomePage() {
           <h2 className={homeStyles.sectionTitle}>Components</h2>
           <nav className={homeStyles.nav}>
             {componentLinks.map((link) => (
+              <Link key={link.path} to={link.path} className={homeStyles.link}>
+                {link.label}
+              </Link>
+            ))}
+          </nav>
+        </section>
+
+        {/* MockTest Section */}
+        <section className={homeStyles.section}>
+          <h2 className={homeStyles.sectionTitle}>MockTest</h2>
+          <nav className={homeStyles.nav}>
+            {mockTestLinks.map((link) => (
               <Link key={link.path} to={link.path} className={homeStyles.link}>
                 {link.label}
               </Link>

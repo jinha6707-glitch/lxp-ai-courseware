@@ -20,6 +20,7 @@ import { FileboxPage } from './pages/FileboxPage';
 import { TagButtonPage } from './pages/TagButtonPage';
 import { TooltipPage } from './pages/TooltipPage';
 import { PopoverPage } from './pages/PopoverPage';
+import { AdditionalInformationPage } from './pages/AdditionalInformationPage';
 
 const App = () => {
   useEffect(() => {
@@ -55,6 +56,10 @@ const App = () => {
           <Route path="/tag-button" element={<TagButtonPage />} />
           <Route path="/tooltip" element={<TooltipPage />} />
           <Route path="/popover" element={<PopoverPage />} />
+          <Route
+            path="/additional-information"
+            element={<AdditionalInformationPage />}
+          />
         </Routes>
       </BrowserRouter>
     </ErrorBoundary>

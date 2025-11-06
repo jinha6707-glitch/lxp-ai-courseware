@@ -52,27 +52,15 @@ export const header = style({
 
 // 트리거
 export const trigger = style({
-  width: '820px',
+  width: '100%',
   height: '64px',
-  padding: '20px 24px',
+  padding: '16px 24px',
   boxSizing: 'border-box',
   background: 'none',
   border: 'none',
   cursor: 'pointer',
   textAlign: 'left',
-  transition: 'all 0.2s ease-in-out',
   outline: 'none',
-
-  '@media': {
-    '(max-width: 668px)': {
-      width: '648px',
-      height: '64px',
-    },
-    '(max-width: 360px)': {
-      width: '328px',
-      height: '120px',
-    },
-  },
 });
 
 // 트리거 콘텐츠
@@ -81,13 +69,6 @@ export const triggerContent = style({
   alignItems: 'center',
   justifyContent: 'space-between',
   width: '100%',
-
-  '@media': {
-    '(max-width: 360px)': {
-      alignItems: 'flex-start',
-      justifyContent: 'flex-start',
-    },
-  },
 });
 
 // 텍스트 영역
@@ -121,11 +102,6 @@ export const icon = style({
   color: 'var(--text-hierarchy-primary)',
   transition: 'transform 0.2s ease-in-out',
   flexShrink: 0,
-});
-
-// 열린 상태의 아이콘 회전
-globalStyle(`${trigger}[data-state='open'] ${icon}`, {
-  transform: 'rotate(180deg)',
 });
 
 // 콘텐츠
