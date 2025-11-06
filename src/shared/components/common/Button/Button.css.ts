@@ -195,8 +195,8 @@ export const buttonSizes = styleVariants({
   small: [
     typo['label-xsm-500'],
     {
-      padding: '8px 16px',
-      height: '36px',
+      padding: '12px 14px',
+      height: '40px',
       borderRadius: radiusValues['radiXsm-8'],
     },
   ],

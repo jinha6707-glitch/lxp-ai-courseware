@@ -10,7 +10,7 @@ export const container = style({
   width: '100%',
   padding: '8px',
   backgroundColor: 'var(--background-hierarchy-secondary)',
-  borderRadius: radiusValues['radi2Xsm-6'],
+  borderRadius: radiusValues['radi3Xsm-4'],
   boxSizing: 'border-box',
   gap: '12px',
 });

@@ -21,6 +21,7 @@ import { TagButtonPage } from './pages/TagButtonPage';
 import { TooltipPage } from './pages/TooltipPage';
 import { PopoverPage } from './pages/PopoverPage';
 import { AdditionalInformationPage } from './pages/AdditionalInformationPage';
+import { RequestSectionPage } from './pages/RequestSectionPage';
 
 const App = () => {
   useEffect(() => {
@@ -60,6 +61,7 @@ const App = () => {
             path="/additional-information"
             element={<AdditionalInformationPage />}
           />
+          <Route path="/request-section" element={<RequestSectionPage />} />
         </Routes>
       </BrowserRouter>
     </ErrorBoundary>

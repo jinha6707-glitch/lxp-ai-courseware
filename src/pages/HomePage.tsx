@@ -26,6 +26,7 @@ export function HomePage() {
 
   const mockTestLinks = [
     { path: '/additional-information', label: 'AdditionalInformation' },
+    { path: '/request-section', label: 'RequestSection' },
   ];
 
   return (
