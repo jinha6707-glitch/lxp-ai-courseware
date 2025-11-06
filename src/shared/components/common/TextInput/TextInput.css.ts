@@ -43,7 +43,7 @@ export const input = style({
   fontSize: '15px',
   fontWeight: 400,
   color: 'var(--text-hierarchy-primary)',
-  background: 'var(--background-hierarchy-primary)',
+  background: 'var(--background-neutral-white)',
   outline: 'none',
   boxSizing: 'border-box',
 

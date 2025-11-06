@@ -65,7 +65,7 @@ export const textarea = style({
   maxHeight: '120px', // 최대 높이 설정
   border: '1px solid var(--border-hierarchy-tertiary)',
   borderRadius: '8px',
-  backgroundColor: 'var(--background-hierarchy-primary)',
+  backgroundColor: 'var(--background-neutral-white)',
   color: 'var(--text-hierarchy-secondary)',
   fontSize: '14px',
   fontFamily: 'inherit',

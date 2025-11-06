@@ -15,7 +15,7 @@ export const trigger = style({
   alignItems: 'center',
   justifyContent: 'space-between',
   width: '100%',
-  backgroundColor: 'var(--background-hierarchy-primary)',
+  backgroundColor: 'var(--background-neutral-white)',
   borderWidth: '1px',
   borderStyle: 'solid',
   borderColor: 'var(--border-hierarchy-primary)',
